@@ -1,0 +1,88 @@
+module
+public import Residue
+public import ShiftedCofactor.Divisibility
+
+/-! # Abel summation for arbitrary widening windows -/
+open Finset Filter OAI.TwoPointCorrelations
+open scoped Topology Classical ComplexConjugate
+noncomputable section
+namespace ShiftedCofactor.TwoPoint
+@[expose] public section
+
+variable {a b : ℕ} {ε C : ℝ} {F : ℕ → ℂ} {U V : ℕ → ℝ}
+
+/-- The harmonic sum before normalisation, with an excluded left endpoint. -/
+def logSum (F : ℕ → ℂ) (a b : ℕ) := ∑ n ∈ Ioc a b,F n/(n:ℂ)
+
+theorem prefix_step (F : ℕ → ℂ) (n : ℕ) :
+    partialSum F (n+1) = partialSum F n+F (n+1) := by
+  exact sum_Icc_succ_top (by omega : 1≤n+1) F
+
+theorem abel (he : 0≤ε) (hc : 0≤C) (hh : ∀ n : ℕ, ‖partialSum F n‖ ≤ ε*n+C)
+    (hab : a≤b) :
+    ‖logSum F a b‖ ≤ ε*harmonicMass (Ioc a b)+2*(ε+C) := by
+  have h₁ (n : ℕ) :
+      ‖partialSum F n/((n:ℂ)+1)‖ ≤ ε+C/((n:ℝ)+1) := by
+    rw [norm_div,show ‖(n:ℂ)+1‖=(n:ℝ)+1 by
+      simpa only [Nat.cast_succ] using Complex.norm_natCast (n+1)]
+    apply (div_le_div_of_nonneg_right (hh n) (by positivity)).trans
+    field_simp
+    linarith
+  have ht (n : ℕ) : C/((n:ℝ)+1) ≤ C :=
+    div_le_self hc (by linarith [Nat.cast_nonneg (α:=ℝ) n])
+  have hi : ‖logSum F a b-partialSum F b/((b:ℂ)+1)‖ ≤
+      ε*harmonicMass (Ioc a b)+ε+2*C-C/((b:ℝ)+1) := by
+    induction b,hab using Nat.le_induction with
+    | base =>
+      simp only [logSum,harmonicMass,Ioc_self,sum_empty,zero_sub,norm_neg,mul_zero,zero_add]
+      linarith [h₁ a,ht a]
+    | succ n hn ih =>
+      let E := logSum F a n-partialSum F n/((n:ℂ)+1)
+      let D := partialSum F (n+1)
+      have hu : harmonicMass (Ioc a (n+1))=harmonicMass (Ioc a n)+1/((n:ℝ)+1) := by
+        rw [harmonicMass,harmonicMass,sum_Ioc_succ_top hn,Nat.cast_succ]
+      have hw : logSum F a (n+1)=logSum F a n+F (n+1)/((n:ℂ)+1) := by
+        rw [logSum,logSum,sum_Ioc_succ_top hn,Nat.cast_succ]
+      rw [hu,hw,Nat.cast_succ,Nat.cast_succ]
+      have hv : logSum F a n+F (n+1)/((n:ℂ)+1)-D/((n:ℂ)+1+1) =
+          E+D/((n:ℂ)+1+1)/((n:ℂ)+1) := by
+        have hn1 : (n:ℂ)+1≠0 := by exact_mod_cast (Nat.succ_ne_zero n)
+        have hn2 : (n:ℂ)+1+1≠0 := by exact_mod_cast (Nat.succ_ne_zero (n+1))
+        unfold E D
+        rw [prefix_step]
+        field_simp
+        ring
+      rw [hv]
+      refine (norm_add_le _ _).trans ((add_le_add ih (show
+        ‖D/((n:ℂ)+1+1)/((n:ℂ)+1)‖≤ε/((n:ℝ)+1)+C/((n:ℝ)+1+1)/((n:ℝ)+1) from ?_)).trans ?_)
+      · have h₂ := h₁ (n+1)
+        simp only [Nat.cast_succ] at h₂
+        rw [norm_div,show ‖(n:ℂ)+1‖=(n:ℝ)+1 by
+          simpa only [Nat.cast_succ] using Complex.norm_natCast (n+1),←add_div]
+        exact div_le_div_of_nonneg_right h₂ (by positivity)
+      · exact le_of_eq (by field_simp;ring)
+  refine (norm_le_norm_sub_add (logSum F a b) (partialSum F b/((b:ℂ)+1))).trans ?_
+  linarith [h₁ b]
+
+theorem log_transfer (hw : widening U V)
+    (hp : ∀ ε : ℝ, 0<ε → ∃ C : ℝ, 0≤C ∧ ∀ n : ℕ, ‖partialSum F n‖ ≤ ε*n+C) :
+    Tendsto (fun i => (∑ n ∈ band (U i) (V i), F n/(n:ℂ))/
+      (Real.log (V i/U i):ℂ)) atTop (𝓝 0) := by
+  apply Metric.tendsto_nhds.mpr
+  intro δ hδ
+  obtain ⟨C,hc,ht⟩ := hp (δ/2) (by positivity)
+  filter_upwards [hw.1,hw.2.eventually_gt_atTop ((3*δ/2+2*C)/(δ/2)),
+    hw.2.eventually_gt_atTop 0] with i hi hl hl'
+  obtain ⟨hu,hv⟩ := hi
+  have hu' : 0<U i := zero_lt_one.trans_le hu
+  have hm := abel (by positivity) hc ht (Nat.floor_mono hv)
+  have hs := window_upper hu' hv
+  rw [dist_zero_right,norm_div,Complex.norm_real,Real.norm_eq_abs,abs_of_pos hl',div_lt_iff₀ hl']
+  unfold logSum at hm
+  unfold band at hs ⊢
+  linarith only [hm,mul_le_mul_of_nonneg_left hs (by positivity : 0≤δ/2),
+    (div_lt_iff₀ (by positivity : 0<δ/2)).mp hl]
+
+end
+end ShiftedCofactor.TwoPoint
+end

@@ -13,4 +13,12 @@ Adapted from Brice Pouly, under Apache-2.0
 https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/tree/90e1295fb8a3c30fe48192298347568c6b44dc41
 Namespace and imports changed. See docs/reuse.json for all 3 files.
 
+The optional source adaptation in scripts/two_point uses the OpenAI math
+release under Apache-2.0, pinned at
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1
+It changes module headers, imports, exposure, options and compatibility with
+Lean 4.37.0-rc2. The selected auxiliary files originate in the two patches
+supplied by that release. See scripts/two_point/README.md and port.json for
+credits, exact file digests, transformations and the separate proof scope.
+
 The software in this repository is distributed under Apache-2.0.

@@ -1,0 +1,72 @@
+module
+public import OAI.NumberTheory.TwoPointCorrelations.FinalMain
+public import Mathlib.NumberTheory.ArithmeticFunction.Moebius
+public import Mathlib.NumberTheory.Harmonic.Bounds
+
+/-! # Fixed affine tests for the cofactor variables
+This file imports the optional two-point library built from the pinned release.
+All results below use its proved theorems, including the uniform distance bound. -/
+
+open Finset Filter OAI.TwoPointCorrelations
+open scoped Topology Classical
+noncomputable section
+namespace ShiftedCofactor.TwoPoint
+@[expose] public section
+
+/-- The Möbius function in the codomain used by the correlation theorem. -/
+def mu (n : ℕ) : ℂ := ArithmeticFunction.moebius n
+
+theorem liouville_unpretentious : UniformlyNonpretentious liouville := by
+  obtain ⟨C,_,hd⟩ := mrt_weak_hurwitz_growth.liouville_distance
+  intro q hq χ K
+  have hl : Tendsto (fun x : ℕ => Real.log (x:ℝ)) atTop atTop :=
+    Real.tendsto_log_atTop.comp tendsto_natCast_atTop_atTop
+  have hq' := ((tendsto_rpow_atTop (by norm_num : (0:ℝ)<1/125)).comp hl).eventually_ge_atTop (q:ℝ)
+  have ht := (Real.tendsto_log_atTop.comp hl).eventually_ge_atTop (10*(K+C))
+  filter_upwards [hd,hq',ht] with X hx hm he
+  intro t ht'
+  refine le_trans ?_ (hx q hq hm χ t ht')
+  simp only [Function.comp_apply] at he
+  linarith
+
+theorem mu_unpretentious : UniformlyNonpretentious mu := by
+  intro q hq χ K
+  filter_upwards [liouville_unpretentious q hq χ K] with N hn
+  intro t ht
+  refine le_trans (hn t ht) (le_of_eq ?_)
+  apply sum_congr rfl
+  intro p hp
+  have hp' : p.Prime := (mem_filter.mp hp).2
+  have he : mu p=liouville p := by
+    rw [mu,liouville,ArithmeticFunction.liouville_apply hp'.ne_zero,
+      ArithmeticFunction.moebius_apply_of_squarefree hp'.squarefree]
+  rw [he]
+
+theorem mu_multiplicative : OAI.TwoPointCorrelations.Multiplicative mu := by
+  intro m n _ _ h
+  simp [mu,ArithmeticFunction.isMultiplicative_moebius.2 h]
+
+theorem mu_bounded : OneBounded mu := by
+  intro n _
+  rw [mu,Complex.norm_intCast]
+  exact_mod_cast (ArithmeticFunction.abs_moebius_le_one (n:=n))
+
+theorem strong_sign (f : ℕ → ℂ) (hf : f=liouville ∨ f=mu) :
+    OAI.TwoPointCorrelations.Multiplicative f ∧ OneBounded f ∧ UniformlyNonpretentious f := by
+  rcases hf with rfl|rfl
+  · exact ⟨liouville_multiplicative,liouville_oneBounded,liouville_unpretentious⟩
+  · exact ⟨mu_multiplicative,mu_bounded,mu_unpretentious⟩
+
+/-- In particular all four pairs drawn from λ and μ have cancellation for
+distinct fixed affine forms. A bounded multiplicative second function suffices. -/
+theorem ordinary (f g : ℕ → ℂ) (hf : f=liouville ∨ f=mu)
+    (hg : OAI.TwoPointCorrelations.Multiplicative g) (hg' : OneBounded g)
+    (a c b d : ℕ) (ha : 0<a) (hc : 0<c) (hne : a*d≠c*b) :
+    Tendsto (fun N : ℕ => (∑ n ∈ Icc 1 N, f (a*n+b)*g (c*n+d))/(N : ℂ)) atTop (𝓝 0) := by
+  obtain ⟨hm,hp,hn⟩ := strong_sign f hf
+  exact OAI.OrdinaryTwoPointCorrelations.affine_corrected_elliott
+    f g hm hg hp hg' (Or.inl hn) a c b d ha hc hne
+
+end
+end ShiftedCofactor.TwoPoint
+end

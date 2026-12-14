@@ -1,0 +1,94 @@
+module
+public import Dilation
+
+/-! # Progression restrictions before logarithmic summation -/
+open Finset Filter OAI.TwoPointCorrelations
+open scoped Topology Classical ComplexConjugate
+noncomputable section
+namespace ShiftedCofactor.TwoPoint
+@[expose] public section
+
+variable {q r : ℕ} {F : ℕ → ℂ}
+
+/-- Unweighted prefixes over positive arguments. -/
+def partialSum (F : ℕ → ℂ) (N : ℕ) := ∑ n ∈ Icc 1 N,F n
+
+/-- A prefix bound valid even below the asymptotic threshold. -/
+theorem small_prefix (h : Tendsto (fun N : ℕ => partialSum F N/(N:ℂ)) atTop (𝓝 0))
+    {ε : ℝ} (he : 0<ε) :
+    ∃ C : ℝ,0≤C ∧ ∀ n : ℕ, ‖partialSum F n‖ ≤ ε*n+C := by
+  obtain ⟨N,hN⟩ := eventually_atTop.mp
+    (((tendsto_iff_norm_sub_tendsto_zero.mp h).eventually_lt_const he).and (eventually_gt_atTop 0))
+  let C := ∑ i ∈ range N,‖partialSum F i‖
+  have hc : 0≤C := sum_nonneg (fun _ _ => norm_nonneg _)
+  refine ⟨C,hc,fun n => ?_⟩
+  rcases lt_or_ge n N with hn|hn
+  · refine le_trans ?_ (le_add_of_nonneg_left (by positivity : (0:ℝ)≤ε*n))
+    exact single_le_sum (f:=fun i => ‖partialSum F i‖) (fun _ _ => norm_nonneg _)
+      (mem_range.mpr hn)
+  obtain ⟨hx,hp⟩ := hN n hn
+  rw [sub_zero,norm_div,Complex.norm_natCast] at hx
+  exact ((div_lt_iff₀ (Nat.cast_pos.mpr hp)).mp hx).le.trans (le_add_of_nonneg_right hc)
+
+/-- The remainder representative r may be zero, in which case no
+initial term is present. -/
+theorem reindex (hq : 0<q) (hr : r<q) (N : ℕ) :
+    {n ∈ Icc 1 N | n%q=r} = ({r} : Finset ℕ).filter (fun i => i ∈ Icc 1 N) ∪
+      (Icc 1 ((N-r)/q)).image (fun k => q*k+r) := by
+  ext n
+  simp only [mem_filter,mem_Icc,mem_union,mem_singleton,mem_image]
+  constructor
+  · rintro ⟨⟨hn,hN⟩,he⟩
+    have ht := Nat.mod_add_div n q
+    rw [he] at ht
+    by_cases h : n/q=0
+    · left
+      rw [h,mul_zero,add_zero] at ht
+      exact ⟨ht.symm,hn,hN⟩
+    right
+    refine ⟨n/q,⟨Nat.one_le_iff_ne_zero.mpr h,(Nat.le_div_iff_mul_le hq).mpr ?_⟩,by omega⟩
+    rw [mul_comm]
+    omega
+  rintro (⟨rfl,h⟩|⟨k,⟨hk,hk'⟩,rfl⟩)
+  · exact ⟨h,Nat.mod_eq_of_lt hr⟩
+  have he := (Nat.le_div_iff_mul_le hq).mp hk'
+  rw [mul_comm] at he
+  have hp : 0<q*k := Nat.mul_pos hq hk
+  exact ⟨⟨by omega,by omega⟩,by rw [add_comm,Nat.add_mul_mod_self_left,Nat.mod_eq_of_lt hr]⟩
+
+theorem prefix_residue (hq : 0<q) (hr : r<q) (N : ℕ) :
+    ‖partialSum (fun n => if n%q=r then F n else 0) N‖ ≤
+      ‖F r‖+‖partialSum (fun k => F (q*k+r)) ((N-r)/q)‖ := by
+  have h₁ : Set.InjOn (fun k => q*k+r) (↑(Icc 1 ((N-r)/q)) : Set ℕ) := by
+    intro i _ j _ he
+    exact Nat.eq_of_mul_eq_mul_left hq (Nat.add_right_cancel he)
+  have hd : Disjoint (({r} : Finset ℕ).filter (fun i => i ∈ Icc 1 N))
+      ((Icc 1 ((N-r)/q)).image (fun k => q*k+r)) := by
+    refine disjoint_left.mpr (fun x hx hx' => ?_)
+    obtain ⟨k,hk,hxk⟩ := mem_image.mp hx'
+    have hp : 0<q*k := Nat.mul_pos hq (mem_Icc.mp hk).1
+    have he := mem_singleton.mp (mem_filter.mp hx).1
+    omega
+  rw [partialSum,←sum_filter,reindex hq hr,sum_union hd,sum_image h₁,partialSum]
+  refine (norm_add_le _ _).trans (add_le_add ?_ le_rfl)
+  rw [sum_filter,sum_singleton]
+  split
+  · exact le_rfl
+  · rw [norm_zero];exact norm_nonneg _
+
+/-- Frequencies on an arithmetic progression expressed using the original
+prefix length. Only the upper estimate on the reindexed length is needed. -/
+theorem small_residue (hq : 0<q) (hr : r<q)
+    (h : Tendsto (fun N : ℕ => partialSum (fun k => F (q*k+r)) N/(N:ℂ)) atTop (𝓝 0))
+    {ε : ℝ} (he : 0<ε) :
+    ∃ C : ℝ,0≤C ∧ ∀ N : ℕ,
+      ‖partialSum (fun n => if n%q=r then F n else 0) N‖ ≤ ε*N+C := by
+  obtain ⟨C,hc,ht⟩ := small_prefix h he
+  refine ⟨‖F r‖+C,by positivity,fun N => (prefix_residue hq hr N).trans ?_⟩
+  have h₁ : (↑((N-r)/q:ℕ):ℝ)≤N := Nat.cast_le.mpr
+    ((Nat.div_le_self _ _).trans (Nat.sub_le _ _))
+  linarith [ht ((N-r)/q),mul_le_mul_of_nonneg_left h₁ he.le]
+
+end
+end ShiftedCofactor.TwoPoint
+end

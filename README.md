@@ -8,6 +8,8 @@ Lean 4 development for [Brice Pouly’s paper](https://doi.org/10.5281/zenodo.24
 * The [critical argument](docs/critical.md) gives a fourth-moment alternative to the normal approximation. The [message estimates](docs/side-information.md) give a stronger information bound and a sharp leading coefficient for general matrices.
 * The [source index](docs/concordance.md), [related work](docs/related-work.md) and [finite examples](docs/audit.json) distinguish the original edition, the proposed improvements and the tests. The Zenodo manuscript remains unchanged.
 
+The [optional two-point component](scripts/two_point/README.md) proves the affine cancellation input for both Liouville and Möbius on every widening harmonic window. It also proves the finite Gram bound uniformly in the active subset, bounded coefficients and common test for any fixed finite family of slopes. Its [Lean kernel report](docs/two-point.json) is separate from the main comparison.
+
 ## Verification
 
 The toolchain is [Lean 4.37.0-rc2](lean-toolchain) with [pinned dependencies](lake-manifest.json). With these and the comparator installed, run

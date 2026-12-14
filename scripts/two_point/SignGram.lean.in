@@ -1,0 +1,86 @@
+module
+public import DilationLaw
+public import ShiftedCofactor.Gram
+
+/-! # Uniformity in all bounded coefficients and common tests for a fixed slope bank -/
+open Finset Filter OAI.TwoPointCorrelations
+open scoped Topology Classical ComplexConjugate
+noncomputable section
+namespace ShiftedCofactor.TwoPoint
+@[expose] public section
+
+variable {q a c b : ℕ} {U V : ℕ → ℝ} {R : Finset ℕ}
+
+/-- Restrict a window to any fixed set of residues, for example those
+coprime to a fixed product of small primes. -/
+def selected (U V : ℝ) (q : ℕ) (R : Finset ℕ) :=
+  (band U V).filter (fun n => n%q ∈ R)
+
+/-- Harmonic weights divided by the original logarithmic length. -/
+def harmonicWeight (U V : ℝ) (n : ℕ) := 1/(n:ℝ)/Real.log (V/U)
+
+/-- Distinct slopes have vanishing Gram entries on every fixed set of residues. -/
+theorem pair_zero (f : ℕ → ℂ) (hf : f=liouville ∨ f=mu)
+    (ha : 0<a) (hc : 0<c) (hne : a≠c) (hb : 0<b) (hq : 0<q)
+    (hr : R ⊆ range q) (hw : widening U V) :
+    Tendsto (fun i => pairing (selected (U i) (V i) q R) (harmonicWeight (U i) (V i))
+      (fun n => f (a*n+b)) (fun n => f (c*n+b))) atTop (𝓝 0) := by
+  let F (r i : ℕ) := (∑ n ∈ band (U i) (V i) with n%q=r,
+     f (a*n+b)*conj (f (c*n+b))/(n:ℂ))/(Real.log (V i/U i):ℂ)
+  have hx : ∀ r ∈ R, Tendsto (F r) atTop (𝓝 0) := by
+    intro r h
+    have ht := shifted_sign f hf ha hc hne hb hq r hw
+    rw [Nat.mod_eq_of_lt (mem_range.mp (hr h))] at ht
+    exact ht
+  have hs := tendsto_finsetSum (a:=fun _ => (0:ℂ)) R hx
+  rw [sum_const_zero] at hs
+  refine hs.congr fun i => ?_
+  rw [pairing,←sum_fiberwise_of_maps_to (s:=selected (U i) (V i) q R) (g:=fun n => n%q) (t:=R)
+    (fun n hn => (mem_filter.mp hn).2)]
+  refine sum_congr rfl fun r h => ?_
+  have he : {n ∈ selected (U i) (V i) q R | n%q=r}={n ∈ band (U i) (V i) | n%q=r} := by
+    ext n
+    simp only [selected,mem_filter]
+    grind
+  rw [he]
+  unfold F
+  rw [sum_div]
+  refine sum_congr rfl fun n _ => ?_
+  simp only [harmonicWeight,Complex.ofReal_div,Complex.ofReal_one,Complex.ofReal_natCast]
+  ring
+
+/-- Finite-slope estimate of Proposition 3.1 with no off-diagonal hypothesis.
+The active subset, coefficients and common bounded multiplier may all depend
+on the window index, after the finite bank and residue set have been fixed. -/
+theorem uniform_sign_bank (f : ℕ → ℂ) (hf : f=liouville ∨ f=mu)
+    (hb : 0<b) (hq : 0<q) (hr : R ⊆ range q) (hw : widening U V)
+    (J : Finset ℕ) (hj : ∀ a ∈ J,0<a) {ε : ℝ} (he : 0<ε) :
+    ∀ᶠ i in atTop, ∀ A ⊆ J, ∀ x y : ℕ → ℂ, boundedTest x → boundedTest y →
+      let S := selected (U i) (V i) q R
+      let w := harmonicWeight (U i) (V i)
+      let M := ∑ n ∈ S,w n
+      ‖∑ n ∈ S,(w n:ℂ)*y n*(∑ a ∈ A,x a*f (a*n+b))‖^2 ≤
+        M*((A.card:ℝ)*(M+A.card*ε)) := by
+  have ht : ∀ᶠ i in atTop, ∀ a ∈ J,∀ c ∈ J,a≠c →
+      ‖pairing (selected (U i) (V i) q R) (harmonicWeight (U i) (V i))
+        (fun n => f (a*n+b)) (fun n => f (c*n+b))‖≤ε := by
+    refine (eventually_all_finset J).mpr fun a ha => (eventually_all_finset J).mpr fun c hc => ?_
+    by_cases hn : a=c
+    · exact Eventually.of_forall fun _ h => (h hn).elim
+    have h := (tendsto_iff_norm_sub_tendsto_zero.mp
+      (pair_zero f hf (hj _ ha) (hj _ hc) hn hb hq hr hw)).eventually_lt_const he
+    filter_upwards [h] with i hi
+    rw [sub_zero] at hi
+    exact fun _ => hi.le
+  filter_upwards [ht,hw.2.eventually_gt_atTop 0] with i hi hp
+  intro A hA x y hx hy S w M
+  refine allocation_transfer (N:=S) (J:=A) (b:=w) (u:=fun a n => f (a*n+b)) ?_ ?_
+    (fun a ha c hc => hi a (hA ha) c (hA hc)) he.le hx hy
+  · intro n _
+    exact div_nonneg (by positivity) hp.le
+  · intro a _ n
+    exact (strong_sign f hf).2.1 _ (by omega)
+
+end
+end ShiftedCofactor.TwoPoint
+end

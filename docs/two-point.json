@@ -1,0 +1,75 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "source": "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1",
+  "manifest_sha256": "f6d162c5e8c784138879bd36e7346438cb1fba7c9b5af73e87ff5ca3735f8ea6",
+  "upstream_modules": 1560,
+  "modules_with_specific_edits": 45,
+  "namespace_counts": {
+    "OAI": 1539,
+    "PrimeNumberTheoremAnd": 14,
+    "StrongPNT": 7
+  },
+  "source_sha256": {
+    "Dilation": "e86f9cd1310c013b895bd63d93b02abbe3dd5d7c300fded156fe442b980c1bcf",
+    "Residue": "4936d5e2555f9fb3d06b6a99831d6178ce3cd84ba9334c86cd3a6109c72ca7c5",
+    "LogTransfer": "f16a7a35eedce4fe4f4a1d5a8a3f9052cb624d590f07dbb62872c617689ae708",
+    "DilationLaw": "e674a0b96e144131bee5e36c33c8a2cd5f6444b93a3e3015169004ad5f945e70",
+    "SignGram": "8ffcd9680abb48373a4865bfcc83c94ac7f058572e064721d9a010fb3b53b213"
+  },
+  "axiom_inventory": {
+    "OAI.OrdinaryTwoPointCorrelations.liouville_log_saving": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OAI.OrdinaryTwoPointCorrelations.binary_corrected_elliott": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OAI.OrdinaryTwoPointCorrelations.affine_corrected_elliott": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.liouville_unpretentious": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.mu_unpretentious": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.ordinary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.log_affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.shifted_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.pair_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ShiftedCofactor.TwoPoint.uniform_sign_bank": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "fresh_kernel_replay": "leanchecker --fresh --verbose SignGram",
+  "status": "accepted",
+  "scope": "Local Lean checks of the optional component. No Palomar submission."
+}

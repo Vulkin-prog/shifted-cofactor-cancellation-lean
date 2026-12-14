@@ -1,0 +1,57 @@
+module
+public import LogTransfer
+
+/-! # Affine cancellation in any fixed residue class on every widening window -/
+open Finset Filter OAI.TwoPointCorrelations
+open scoped Topology Classical ComplexConjugate
+noncomputable section
+namespace ShiftedCofactor.TwoPoint
+@[expose] public section
+
+variable {q a c b d : ℕ} {U V : ℕ → ℝ}
+
+/-- Restriction to any fixed progression, including its residue zero.
+The denominator is the logarithmic length of the original window. -/
+theorem log_affine (f g : ℕ → ℂ) (hf : f=liouville ∨ f=mu)
+    (hg : OAI.TwoPointCorrelations.Multiplicative g) (hg' : OneBounded g)
+    (ha : 0<a) (hc : 0<c) (hne : a*d≠c*b) (hq : 0<q) (r : ℕ)
+    (hw : widening U V) :
+    Tendsto (fun i => (∑ n ∈ band (U i) (V i) with n%q=r%q,
+         (f (a*n+b)*g (c*n+d))/(n:ℂ))/(Real.log (V i/U i):ℂ)) atTop (𝓝 0) := by
+  let s := r%q
+  let F (n : ℕ) := f (a*n+b)*g (c*n+d)
+  have ht : a*q*(c*s+d)≠c*q*(a*s+b) := by
+    intro he
+    have h : a*c*q*s+q*(a*d)=a*c*q*s+q*(c*b) := by
+      calc
+        _ = a*q*(c*s+d) := by ring
+        _ = c*q*(a*s+b) := he
+        _ = _ := by ring
+    exact hne (Nat.eq_of_mul_eq_mul_left hq (Nat.add_left_cancel h))
+  have hx : Tendsto (fun N : ℕ => partialSum (fun k => F (q*k+s)) N/(N:ℂ)) atTop (𝓝 0) := by
+    have hu (a b k : ℕ) : a*(q*k+s)+b=a*q*k+(a*s+b) := by ring
+    simp only [partialSum,F,hu]
+    exact ordinary f g hf hg hg' _ _ _ _ (Nat.mul_pos ha hq) (Nat.mul_pos hc hq) ht
+  have hv := log_transfer (F:=fun n => if n%q=s then F n else 0) hw
+    (fun _ he => small_residue hq (Nat.mod_lt r hq) hx he)
+  refine hv.congr fun i => ?_
+  simp only [F,s,sum_filter,ite_div,zero_div]
+
+theorem real_sign (f : ℕ → ℂ) (hf : f=liouville ∨ f=mu) (n : ℕ) :
+    conj (f n)=f n := by
+  rcases hf with rfl|rfl <;> simp [liouville,mu]
+
+/-- The dilation input in Section 2.1. There is no restriction on the
+lower endpoint except eventual positivity at scale one. -/
+theorem shifted_sign (f : ℕ → ℂ) (hf : f=liouville ∨ f=mu)
+    (ha : 0<a) (hc : 0<c) (hne : a≠c) (hb : 0<b) (hq : 0<q) (r : ℕ)
+    (hw : widening U V) :
+    Tendsto (fun i => (∑ n ∈ band (U i) (V i) with n%q=r%q,
+      f (a*n+b)*conj (f (c*n+b))/(n:ℂ))/(Real.log (V i/U i):ℂ)) atTop (𝓝 0) := by
+  obtain ⟨hm,hp,_⟩ := strong_sign f hf
+  simp only [real_sign f hf]
+  exact log_affine f f hf hm hp ha hc (fun h => hne (Nat.eq_of_mul_eq_mul_right hb h)) hq r hw
+
+end
+end ShiftedCofactor.TwoPoint
+end
