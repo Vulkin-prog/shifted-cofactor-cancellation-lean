@@ -1,0 +1,28 @@
+{
+  "finite_checks": {
+    "source_sha256": "7177cd532574197569de377f3eea40f97624f748c94ac07a64939a0bb1766d4a",
+    "reference_sha256": "b055b4b15137408beb6bb1772391c815820d6f0e81758e1b466138f9be9006dd",
+    "output_sha256": "b055b4b15137408beb6bb1772391c815820d6f0e81758e1b466138f9be9006dd",
+    "original_environment": {
+      "python": "3.12.14",
+      "mpmath": "1.3.0",
+      "sympy": "1.14.0"
+    },
+    "environment": {
+      "python": "3.12.14",
+      "mpmath": "1.3.0",
+      "sympy": "1.14.0"
+    },
+    "all_results_equal_excluding_environment": true,
+    "identical_bytes": true
+  },
+  "observation_checks": {
+    "source_sha256": "d7d0e1b28d109f5694eba60cec0f134465c7cba8052ea02844a13f80e50a2e47",
+    "reference_sha256": "d54a0f07b612d5415625356cdef42a7302075973af9a37b58e16cdf0044ddbb1",
+    "output_sha256": "d54a0f07b612d5415625356cdef42a7302075973af9a37b58e16cdf0044ddbb1",
+    "original_environment": null,
+    "environment": null,
+    "all_results_equal_excluding_environment": true,
+    "identical_bytes": true
+  }
+}

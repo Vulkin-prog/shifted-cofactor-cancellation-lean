@@ -18,7 +18,10 @@ lake comparator --paranoid --json
 python3 scripts/axioms.py
 python3 scripts/check_sources.py
 python3 scripts/audit.py
+python3 scripts/replay.py /path/to/Shifted_Cofactor_Cancellation_LaTeX.zip
 ```
+
+The last command runs the two original checks from the SHA-256-verified source ZIP. It needs mpmath and SymPy. See [the replay log](docs/replay.json).
 
 The [independent interface](Challenge.lean) contains 75 comparison statements. Deliberate statement holes are confined to that file. [Solution](Solution.lean) uses the [proof library](ShiftedCofactor.lean). See [validation](docs/validation.json), the [six local kernel reports](docs/comparator-report.json), the [axiom inventory](docs/axioms.json) and the [local rendering check](docs/rendering.json). To rebuild the note see [the proof summary](docs/two-sided-recovery.md).
 
