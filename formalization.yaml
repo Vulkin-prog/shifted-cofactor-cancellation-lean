@@ -1,0 +1,82 @@
+version: v0.4
+project:
+  name: Shifted-cofactor cancellation and a multiplicity threshold for product representations
+  description: Uniform subcritical recovery with squarefree shift, every widening window, independent
+    dyads, and exact sparse prediction limits.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+sources:
+- title: Shifted-cofactor cancellation and a multiplicity threshold for product representations
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24578832
+  type: paper
+  relationship: formalizes
+  location: Theorem 1.2, Proposition 3.1 (first moment and uniform finite estimate), Lemma 4.1 (auxiliary
+    bounds), Corollary 4.2 (matrix and information implications), Proposition 4.3, Lemmas 5.1, 6.1 and
+    7.1 and a strengthening of the recovery range.
+  note: Partial. The full subcritical result is proved, including the previously open half-layer example.
+    The cancellation direction is separate.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Formalize exact divisor certificates, prove estimates on both marginals and seek
+      a proof uniform in the window.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The detector is a function of the product alone. Exchange extraction, the two prime generating
+    functions, both profiles and all normalizations are proved. No heuristic prime model enters recovery.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Three weighted prime choices preserve both dyadic restrictions. Residual splits recover the subcritical
+    exponent when the original accounting scale is unavailable.
+  - The layer bounds use the prime number theorem in Mathlib and elementary estimates. No Sathe–Selberg
+    asymptotic is assumed.
+  - The profile bound on the cofactor is obtained directly on a single dyad. The lower tail is taken
+    for each fixed sieve before increasing its cutoff.
+  - Theorem 1.2 is strengthened to every widening window and to independent pairs of large dyads. The
+    squarefree density is at least one third.
+  - Profile bounds allow every fixed finite prime exclusion and any limiting divisor ratio below one.
+  - The information estimates use general complex matrices. An entropy bound and a sharp matrix example
+    supplement the list bound. Arithmetic sharpness is not claimed.
+  - The support improvement and fourth-moment estimates are ingredients for a shorter critical argument.
+    The arithmetic limit, independence model and infinite sequence of hits are not thereby proved.
+  - The optimal sparse values optimize over all complex tests of modulus at most one. No converse cancellation
+    or optimal value away from the sparse regime follows from the lower bounds.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/split-quartic-moments-lean/tree/9c94bd7d785602a849cf9ab56f88b62dda1c8982
+  relationship: adapts
+  note: 1 modules adapted. See docs/reuse.json for the precise file-level provenance.
+- id: https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/tree/90e1295fb8a3c30fe48192298347568c6b44dc41
+  relationship: adapts
+  note: 3 modules adapted. See docs/reuse.json for the precise file-level provenance.

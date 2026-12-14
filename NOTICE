@@ -1,0 +1,16 @@
+Shifted-cofactor cancellation and a multiplicity threshold for product representations
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24578832
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/split-quartic-moments-lean/tree/9c94bd7d785602a849cf9ab56f88b62dda1c8982
+Namespace and imports changed. See docs/reuse.json for all 1 files.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/tree/90e1295fb8a3c30fe48192298347568c6b44dc41
+Namespace and imports changed. See docs/reuse.json for all 3 files.
+
+The software in this repository is distributed under Apache-2.0.

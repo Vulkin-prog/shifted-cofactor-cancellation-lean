@@ -1,0 +1,5140 @@
+{
+  "ShiftedCofactor.J": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.J_continuous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.J_derivative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.J_strict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Mark": {
+    "axioms": [],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "abbrev"
+  },
+  "ShiftedCofactor.Occurrence": {
+    "axioms": [],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "ShiftedCofactor.Quad": {
+    "axioms": [],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "ShiftedCofactor.Results.J_strict": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.account_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.all_exchanges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.all_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.allocation_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.allocation_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.basel_conditional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.block_probability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.choose_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.choose_phases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.common_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.conditional_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.conditioned_sparse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.cost_tends_to_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.count_selections": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.d_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.decoder_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.decoder_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.direct_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.disclosure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.divides_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.dyadic_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.dyadic_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.exchange_factors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.generating": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.guaranteed_information": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.half_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.half_one_sided": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.half_subcritical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.inverse_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.joint_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.kurtosis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.layer_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.left_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.list_information": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.list_variational": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.log_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.lower_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.m_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.mertens_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.mertens_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.message_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.message_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.message_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.multiplicity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.natural_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.optimal_lists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.peel_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.positive_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.positive_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.profile_limits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.replacements": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.reverse_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.right_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.root_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.row_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.scale_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.sharp_message": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.sparse_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.sparse_shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.sparse_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.squarefree_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.support_defect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.support_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.survival_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.top_messages": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.tree_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.triple_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.uniform_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.uniqueness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.volume": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.weighted_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Results.window_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.Triple": {
+    "axioms": [],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "ShiftedCofactor.abel_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Abel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.above_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.account": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.account_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.admitted": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.all_exchanges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Shells.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.all_selections": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.all_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Recovery.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.allocation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Allocation.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.allocation_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Allocation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.allocation_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Gram.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.allowed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.almost_rough": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SmallPrime.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.ambiguous": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.artin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.artin_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.assemble": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LayerLower.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.at_root": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.at_vertex": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.available": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.balanced_lists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Balanced.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.band_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.band_diverges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.band_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Divisibility.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.bank": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pool.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.barred": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.barred_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.baseMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.base_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/DyadicCollision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.base_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pool.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.basel_conditional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Basel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.below_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Moments.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.below_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.bigPrimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LayerLower.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.big_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LayerLower.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.block_probability": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Critical.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.boundedTest": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.branching": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.capped": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.capped_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pivots.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.ceilingAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.certain_list": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.channel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Message.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.charge_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pivots.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.choices": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.choicesAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Dyad.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.choicesBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Dyad.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.choose_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rates.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.choose_phases": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PhaseChoice.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.chosen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.class_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pool.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.coefficient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.coefficient_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.coefficient_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.coefficient_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.coefficient_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Collision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.common_rate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rates.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.common_site": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.comparable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Collision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.conditional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.conditional_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.conditional_tile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileTile.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.conditioned_sparse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SparseTail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.cost_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Shells.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.cost_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.cost_tends_to_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Shells.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.count_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Counting.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.count_multiples": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.count_selections": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.cover_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/GcdTail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.cutBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PhaseChoice.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.cut_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disintegration.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.cuts": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.d_exceptions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Normalization.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.d_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LargeDeviation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.d_profiles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileLimits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.decay_per_shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Shells.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.decoded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Decoder.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.decoder": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.decoder_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Decoder.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.decoder_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Decoder.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.directRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.direct_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rates.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.discarded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.discarded_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sparse.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.disclosure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.discrepancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Abel.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.discrepancy_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Abel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.discrepancy_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Abel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.divide_harmonic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Divisibility.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.divides_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Divisibility.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.divisible_by_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Powers.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dominated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.dominated_report": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.doubled_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dual_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PhaseChoice.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dyad_level": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Dyad.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dyad_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Dyad.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dyadic_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/DyadicCollision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dyadic_frequency": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Eligible.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.dyadic_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Recovery.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.earlier": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.eligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Eligible.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.empty_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Coefficients.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.encode_erasure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.entropyBound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Entropy.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Powers.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.erase_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.erasure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.erasure_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Coefficients.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.euler_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.euler_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.eventually_contains": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.exceptional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Exceptions.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.exchange": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.exchange_factors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Collision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.exp_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Powers.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.exp_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LargeDeviation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.experiment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.extract": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Collision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.factor": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.factorial_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.factors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.fibre_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disintegration.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.filtered_envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.filtered_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileLimits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.filtered_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.filtered_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.first_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Triple.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.first_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.fit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.fits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Normalization.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.fits_any": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Normalization.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.fixed_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Price.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.fixed_vertex": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.four_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.four_caps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pool.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.four_rotations": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.fourier_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SharpMessage.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.frequency": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.from_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Moments.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.front": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.front_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LargeDeviation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.generating": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.gibbs_cell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.goodPrimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.good_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.good_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.gram_expansion": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Gram.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.gram_majorant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Gram.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.guaranteed_information": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Lists.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.half_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.half_one_sided": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.half_subcritical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.harmonicMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.harmonic_Ioc": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.harmonic_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Price.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hcount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.hcount_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileTile.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hcount_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Abel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.highCount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileLimits.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.high_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Uniform.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hit_difference": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Eligible.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.hits_crt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hits_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hits_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hits_repeat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hits_single": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hits_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hm_subset": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Exceptions.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.hm_union": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Exceptions.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.in_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Collision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.information": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.injective_labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.inside": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.inside_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Dyad.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.inverse_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.jointFactor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.joint_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.joint_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.kept": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Message.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.kurtosis": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Critical.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.label_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.labels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.labels_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.labels_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.lambdaLabel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.lambda_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.layer_envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Transfer.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.layer_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LayerLower.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.layer_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Normalization.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.leftBank": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.leftProd": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.left_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.left_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.left_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Transfer.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.legal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.level": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "ShiftedCofactor.level_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.level_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.level_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.level_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.level_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.listExperiment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Lists.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.listRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.list_information": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Lists.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.list_variational": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Lists.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.localPass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.local_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.local_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.logSizes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.log_Z": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_edges": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_half_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Supply.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_lower_gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LargeDeviation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_pair_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rates.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_prime_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_prime_sum_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pivots.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.log_upper_gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LargeDeviation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.logs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.losses_vanish": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Uniform.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.lower_choices": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.lower_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Cofactor.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.lower_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Cofactor.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.lower_vanishes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Uniform.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.m_exceptions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Normalization.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.m_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Cofactor.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.m_profiles": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileLimits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.main_scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.many_big": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LayerLower.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.many_eligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Eligible.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.marked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.markedAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.markov_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.markov_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.mass_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.maximum_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Decoder.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.mean_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Transfer.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.mertens_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.mertens_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.messageValue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.message_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Message.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.message_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Entropy.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.message_decay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SharpMessage.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.message_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Entropy.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.mild": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.mild_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.mix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.modulus": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.modulus_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.muLabel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.mu_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.multiplicity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.natural_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.near_dyads": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Volume.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.normalizer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.onList": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Balanced.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.on_list": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Balanced.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.optimal_lists": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Balanced.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.optimum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "ShiftedCofactor.order_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sequences.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.order_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.order_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.order_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.order_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.packet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.packet_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Supply.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.packet_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Coefficients.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.pair_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/DyadicCollision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.pair_rows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sparse.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.pair_union": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/DyadicCollision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.pairing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Gram.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.parameters": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Normalization.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.partial_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.pass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.peel": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.peel_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disintegration.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.periodic": {
+    "axioms": [],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.periodic_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.periodic_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Periodic.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.perturb": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.phase_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Moments.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.phase_moments": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Moments.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.pickSide": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.pick_divides": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.places": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Allocation.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.positive_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sequences.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.positive_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.posterior": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.posterior_nonempty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.power_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Transfer.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.power_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Coefficients.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.primeSum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.primeSupply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Coefficients.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.prime_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.prior": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.prior_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.prior_density": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.profile_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Exceptions.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.profile_limits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileLimits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.projects": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Price.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.quartic_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Critical.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.quotient_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Divisibility.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rad": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.rad_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rad_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rad_moment": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rad_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rad_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Mertens.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rare_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Powers.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.readPrime": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.ready": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.ready_eventually": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Uniform.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.reciprocal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.reciprocal_mild": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.recognized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.recover": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Labels.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.recover_split": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.reduced": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.reducedProfile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.reduced_coefficient": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SmallPrime.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.reduced_harmonic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Price.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.regular": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.rejected": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/LocalSquare.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rem_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Dyad.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rem_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Powers.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.remainders": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.remains": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.remnant": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.remnant_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.replacements": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/OneSided.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.replacements_band": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/OneSided.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.report": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Message.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.report_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Message.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.residual": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.residualLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.residual_excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.residual_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Powers.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.residual_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sparse.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.residual_vanishes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SparseTail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.restore": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.restored": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.restricted_fraction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.retained_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.reverseRate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.reverse_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rates.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.reweight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rho": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.rho_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rho_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rightBank": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.rightProd": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.right_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.right_envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.right_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.right_sieve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.right_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.risk": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.risk_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sparse.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rival": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.root_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Threshold.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rotate_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rough": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.rough_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rough_failure": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SmallPrime.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.rough_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Rough.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.row_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PhaseChoice.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.row_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Entropy.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.row_flat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourierRows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.row_orthogonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourierRows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.row_parseval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourierRows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.same_products": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Price.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.scale": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.scale_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.scale_hi": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.scale_large": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.scale_lo": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.scale_profile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Profiles.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.scale_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Geometry.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sharp_message": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SharpMessage.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sieveMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.sieveMass_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sieve_period": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sieved": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.sieved_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/DyadicCollision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sieved_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/DyadicCollision.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.single_shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Shells.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.small_margin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SparseTail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.smaller": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Peel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.smooth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.smooth_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.smooth_of_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Splits.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sparse_fit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sequences.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sparse_label": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sparse_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sequences.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sparse_recovery": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Sequences.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sparse_shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/OneSided.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sparse_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.split_cells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Allocation.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.square_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.squarefree_full": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Basel.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.squarefree_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.sub_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.success_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Recovery.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.success_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Eligible.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.successful": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.sum_shells": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Shells.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.summable_report": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.supply_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Supply.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.support_defect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Signs.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.support_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Critical.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.supportedLabel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.supported_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Decoder.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.survival": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.survival_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tail_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Message.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tangent_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Entropy.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.telescope_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/PrimeSums.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.telescoping": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/GcdTail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.telescoping_step": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/GcdTail.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.third": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FiniteSieve.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tile": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Recovery.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tile_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/ProfileTile.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tilt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.tilt_apply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tilt_mild": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tilt_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tilted_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Coefficients.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tone": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.tone_rotate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tone_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.top_messages": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Disclosure.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.totalLoss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.tree_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.tripleWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.triple_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Triple.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.triple_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Triple.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.truncate_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/SquareDensity.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.truncated_entropy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Entropy.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.two_average": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/FourPhases.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.uniformFibres": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Multiplicity.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.uniform_collisions": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Uniform.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.uniqueness": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Decoder.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.usual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.variational_list": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Posterior.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.volume": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Volume.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.walk": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.walk_all": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.walk_injective": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Path.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.wedge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.wedge_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Supply.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.wedge_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.wedge_nn": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.wedge_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Packets.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.weightPairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.weight_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pivots.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weighted_cauchy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Gram.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weighted_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Weighted.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weighted_divisors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/OneSided.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weighted_dyad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Weighted.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weighted_layer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Erasures.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.weighted_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Tilt.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.widening": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/BasisData.lean",
+    "kind": "def"
+  },
+  "ShiftedCofactor.width_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pivots.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.window_ratio": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Pivots.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.window_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Windows.lean",
+    "kind": "theorem"
+  },
+  "ShiftedCofactor.window_upper": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "ShiftedCofactor/Divisibility.lean",
+    "kind": "theorem"
+  }
+}

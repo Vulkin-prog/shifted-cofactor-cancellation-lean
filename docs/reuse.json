@@ -1,0 +1,22 @@
+{
+  "ShiftedCofactor/Counting.lean": {
+    "git_blob": "5b2392928f945a7040d3c9905ddc757674394433",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/split-quartic-moments-lean/blob/9c94bd7d785602a849cf9ab56f88b62dda1c8982/QuarticMoments/Counting.lean"
+  },
+  "ShiftedCofactor/GcdTail.lean": {
+    "git_blob": "59754e5c535b67d5b1ce64b397235e303c765ce4",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/blob/90e1295fb8a3c30fe48192298347568c6b44dc41/SmallRoots/GcdTail.lean"
+  },
+  "ShiftedCofactor/Periodic.lean": {
+    "git_blob": "ee65e0d81729ac73c4ae4d3dc0b5a7d2d490cb09",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/blob/90e1295fb8a3c30fe48192298347568c6b44dc41/SmallRoots/Periodic.lean"
+  },
+  "ShiftedCofactor/Tail.lean": {
+    "git_blob": "75f57c879f0a2906532c9c0bb6fd6ee57d54f84a",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/small-roots-fundamental-units-lean/blob/90e1295fb8a3c30fe48192298347568c6b44dc41/SmallRoots/Tail.lean"
+  }
+}
