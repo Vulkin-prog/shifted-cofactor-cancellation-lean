@@ -1,0 +1,169 @@
+[
+  {
+    "env": "theorem",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/01-introduction.tex",
+    "start": 31,
+    "end": 34,
+    "labels": [
+      "thm:cancellation"
+    ],
+    "caption": "Cancellation threshold",
+    "refs": [],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 2,
+    "number": "Theorem 1.1",
+    "sha256": "e40957210440c7765baa07fe6d2ce50a9e129bcc139114b0b080888ef2751692"
+  },
+  {
+    "env": "theorem",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/01-introduction.tex",
+    "start": 43,
+    "end": 64,
+    "labels": [
+      "thm:recovery"
+    ],
+    "caption": "Recovery below the threshold",
+    "refs": [],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 2,
+    "number": "Theorem 1.2",
+    "sha256": "725322de6b26738877c526125157d104c9652b837504f2836c3d9b870bd3c8ba"
+  },
+  {
+    "env": "lemma",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/02-inputs.tex",
+    "start": 38,
+    "end": 50,
+    "labels": [
+      "lem:local",
+      "eq:local-law",
+      "eq:local-layer"
+    ],
+    "caption": "Local law",
+    "refs": [],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 5,
+    "number": "Lemma 2.1",
+    "sha256": "2f554373b8be12e08f0dd463681d1b98bafdb0b819be2e12677ef762bc9196c8"
+  },
+  {
+    "env": "proposition",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/03-transfer.tex",
+    "start": 13,
+    "end": 21,
+    "labels": [
+      "prop:transfer",
+      "eq:transfer",
+      "eq:first-moment"
+    ],
+    "caption": "Finite-cutoff transfer",
+    "refs": [
+      "eq:dilation",
+      "eq:transfer"
+    ],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 6,
+    "number": "Proposition 3.1",
+    "sha256": "93512f9b0d5d3dd772a1a369c7d8779801ee13c75db4ae290b72148073017537"
+  },
+  {
+    "env": "lemma",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/04-cancellation.tex",
+    "start": 45,
+    "end": 50,
+    "labels": [
+      "lem:cutoffs"
+    ],
+    "caption": "Favorable cutoffs",
+    "refs": [],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 8,
+    "number": "Lemma 4.1",
+    "sha256": "69a67f0a00570df5a8dc129884172b99bfea213164cbc4f1b625bc3a248e12dc"
+  },
+  {
+    "env": "corollary",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/04-cancellation.tex",
+    "start": 91,
+    "end": 97,
+    "labels": [
+      "cor:multiplicity"
+    ],
+    "caption": "Lists of candidate cofactors",
+    "refs": [
+      "thm:cancellation"
+    ],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 9,
+    "number": "Corollary 4.2",
+    "sha256": "fd53a48d43e72a091ac054165394bc98f74311b5be6af7f34300eba9954c8a5a"
+  },
+  {
+    "env": "proposition",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/04-cancellation.tex",
+    "start": 111,
+    "end": 119,
+    "labels": [
+      "prop:report"
+    ],
+    "caption": "A message from the divisor",
+    "refs": [
+      "eq:norm",
+      "thm:cancellation"
+    ],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 10,
+    "number": "Proposition 4.3",
+    "sha256": "37373e0db269e6ac6b92f60b63eb9d750fa661c490313400bbeba39ed75660c2"
+  },
+  {
+    "env": "lemma",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/05-exchanges.tex",
+    "start": 17,
+    "end": 26,
+    "labels": [
+      "lem:profiles",
+      "eq:profile-d",
+      "eq:profile-m"
+    ],
+    "caption": "Prime counts at all exchange scales",
+    "refs": [
+      "eq:profile-m"
+    ],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 11,
+    "number": "Lemma 5.1",
+    "sha256": "ef8748e4824b3d925abad20d8cbefe02d04d596df5dc957fd36a1c9c27df9dca"
+  },
+  {
+    "env": "lemma",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/06-recovery.tex",
+    "start": 4,
+    "end": 9,
+    "labels": [
+      "lem:weighted"
+    ],
+    "caption": "An exponentially weighted count",
+    "refs": [],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 14,
+    "number": "Lemma 6.1",
+    "sha256": "3daf437160434161b328f3105e9283a5cbb2590584202881f4e9dfe39abbc4a2"
+  },
+  {
+    "env": "lemma",
+    "source": "Shifted_Cofactor_Cancellation_sources/sections/07-signs.tex",
+    "start": 4,
+    "end": 12,
+    "labels": [
+      "lem:squarefree",
+      "eq:squarefree"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "Shifted_Cofactor_Cancellation.pdf",
+    "page": 16,
+    "number": "Lemma 7.1",
+    "sha256": "ffe9fd591ff9e9a0fda23474659474ff90922da5ed0c125ae0c705b152af3fb0"
+  }
+]

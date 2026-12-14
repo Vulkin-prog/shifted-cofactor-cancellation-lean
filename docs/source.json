@@ -1,0 +1,25 @@
+{
+  "id": 24578832,
+  "title": "Shifted-cofactor cancellation and a multiplicity threshold for product representations",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24578832",
+  "conceptdoi": "10.5281/zenodo.24578831",
+  "publication_date": "2026-11-27",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "Shifted_Cofactor_Cancellation.pdf",
+      "url": "https://zenodo.org/api/records/24578832/files/Shifted_Cofactor_Cancellation.pdf/content",
+      "size": 570355,
+      "checksum": "md5:6db15adfd7d3afe40995c62b95984390",
+      "sha256": "00d1d1cff2518d9bbcf08877eed3b4bd0f8392c5f9b90fba1fce66932401d700"
+    },
+    {
+      "filename": "Shifted_Cofactor_Cancellation_LaTeX.zip",
+      "url": "https://zenodo.org/api/records/24578832/files/Shifted_Cofactor_Cancellation_LaTeX.zip/content",
+      "size": 44866,
+      "checksum": "md5:ad21fd601c456154842769065cd142d1",
+      "sha256": "bbc3ade8c0ed9f9a6a6ac595beafe819958d899ffa539cb5be65b89faa32cf0e"
+    }
+  ]
+}
