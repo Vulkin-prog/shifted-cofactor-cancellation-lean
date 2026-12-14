@@ -1,0 +1,135 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 3125\nchecked 71742 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 71745 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 71745 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 2.2s (index 0.0s), check 19.4s\ncon-leche: stats: check pool: 19.421s wall, 5 workers, 71745 records, busy 96.885s (99.7%); tail 0.046s after the last start, 5 busy then, 0.105s worker-time in it (45.1%)\ncon-leche: stats: peak RSS 0.67 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "export_challenge":
+  {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+  "config":
+  {"theorem_names":
+   ["ShiftedCofactor.Results.J_strict",
+    "ShiftedCofactor.Results.root_unique",
+    "ShiftedCofactor.Results.half_subcritical",
+    "ShiftedCofactor.Results.half_one_sided",
+    "ShiftedCofactor.Results.common_rate",
+    "ShiftedCofactor.Results.choose_margin",
+    "ShiftedCofactor.Results.generating",
+    "ShiftedCofactor.Results.count_selections",
+    "ShiftedCofactor.Results.direct_count",
+    "ShiftedCofactor.Results.reverse_count",
+    "ShiftedCofactor.Results.window",
+    "ShiftedCofactor.Results.log_supply",
+    "ShiftedCofactor.Results.triple_bound",
+    "ShiftedCofactor.Results.tree_bound",
+    "ShiftedCofactor.Results.peel_bound",
+    "ShiftedCofactor.Results.volume",
+    "ShiftedCofactor.Results.account_ge",
+    "ShiftedCofactor.Results.scale_profile",
+    "ShiftedCofactor.Results.all_exchanges",
+    "ShiftedCofactor.Results.exchange_factors",
+    "ShiftedCofactor.Results.collisions",
+    "ShiftedCofactor.Results.cost_tends_to_zero",
+    "ShiftedCofactor.Results.mertens_lower",
+    "ShiftedCofactor.Results.mertens_upper",
+    "ShiftedCofactor.Results.layer_lower",
+    "ShiftedCofactor.Results.left_mass",
+    "ShiftedCofactor.Results.right_mass",
+    "ShiftedCofactor.Results.d_profile",
+    "ShiftedCofactor.Results.m_profile",
+    "ShiftedCofactor.Results.lower_order",
+    "ShiftedCofactor.Results.profile_limits",
+    "ShiftedCofactor.Results.dyadic_collisions",
+    "ShiftedCofactor.Results.uniform_collisions",
+    "ShiftedCofactor.Results.survival_bounds",
+    "ShiftedCofactor.Results.joint_limit",
+    "ShiftedCofactor.Results.conditional_lower",
+    "ShiftedCofactor.Results.natural_shift",
+    "ShiftedCofactor.Results.window_transfer",
+    "ShiftedCofactor.Results.squarefree_windows",
+    "ShiftedCofactor.Results.dyadic_recovery",
+    "ShiftedCofactor.Results.all_windows",
+    "ShiftedCofactor.Results.weighted_count",
+    "ShiftedCofactor.Results.divides_band",
+    "ShiftedCofactor.Results.replacements",
+    "ShiftedCofactor.Results.sparse_shell",
+    "ShiftedCofactor.Results.conditioned_sparse",
+    "ShiftedCofactor.Results.sparse_recovery",
+    "ShiftedCofactor.Results.positive_recovery",
+    "ShiftedCofactor.Results.half_layer",
+    "ShiftedCofactor.Results.basel_conditional",
+    "ShiftedCofactor.Results.uniqueness",
+    "ShiftedCofactor.Results.decoder_bounded",
+    "ShiftedCofactor.Results.decoder_value",
+    "ShiftedCofactor.Results.support_defect",
+    "ShiftedCofactor.Results.positive_signs",
+    "ShiftedCofactor.Results.sparse_signs",
+    "ShiftedCofactor.Results.choose_phases",
+    "ShiftedCofactor.Results.row_energy",
+    "ShiftedCofactor.Results.inverse_moment",
+    "ShiftedCofactor.Results.multiplicity",
+    "ShiftedCofactor.Results.list_variational",
+    "ShiftedCofactor.Results.list_information",
+    "ShiftedCofactor.Results.guaranteed_information",
+    "ShiftedCofactor.Results.optimal_lists",
+    "ShiftedCofactor.Results.disclosure",
+    "ShiftedCofactor.Results.top_messages",
+    "ShiftedCofactor.Results.message_entropy",
+    "ShiftedCofactor.Results.message_cost",
+    "ShiftedCofactor.Results.message_decay",
+    "ShiftedCofactor.Results.sharp_message",
+    "ShiftedCofactor.Results.allocation_transfer",
+    "ShiftedCofactor.Results.allocation_moment",
+    "ShiftedCofactor.Results.support_price",
+    "ShiftedCofactor.Results.block_probability",
+    "ShiftedCofactor.Results.kurtosis"],
+   "solution_module": "Solution",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "definition_names": [],
+   "challenge_module": "Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution":
+  {"output":
+   {"proc":
+    {"stdout":
+     "✔ [7812/7964] Built ShiftedCofactor.BasisData (1.7s)\n✔ [7814/7964] Built ShiftedCofactor.Labels (1.4s)\n✔ [7816/7964] Built ShiftedCofactor.FourPhases (1.6s)\n✔ [7818/7964] Built ShiftedCofactor.Pivots (1.7s)\n✔ [7820/7964] Built ShiftedCofactor.Moments (2.3s)\n✔ [7822/7964] Built ShiftedCofactor.Rates (2.6s)\n✔ [7824/7964] Built ShiftedCofactor.Triple (1.7s)\n✔ [7826/7964] Built ShiftedCofactor.PhaseChoice (1.4s)\n✔ [7828/7964] Built ShiftedCofactor.Message (1.5s)\n✔ [7830/7964] Built ShiftedCofactor.Disclosure (1.4s)\n✔ [7832/7964] Built ShiftedCofactor.Path (3.9s)\n✔ [7834/7964] Built ShiftedCofactor.Entropy (1.8s)\n✔ [7836/7964] Built ShiftedCofactor.Peel (1.4s)\n✔ [7838/7964] Built ShiftedCofactor.FourierRows (1.3s)\n✔ [7840/7964] Built ShiftedCofactor.Disintegration (1.3s)\n✔ [7842/7964] Built ShiftedCofactor.SharpMessage (1.5s)\n✔ [7844/7964] Built ShiftedCofactor.Splits (1.6s)\n✔ [7846/7964] Built ShiftedCofactor.Price (1.6s)\n✔ [7848/7964] Built ShiftedCofactor.Posterior (1.8s)\n✔ [7850/7964] Built ShiftedCofactor.Geometry (1.5s)\n✔ [7852/7964] Built ShiftedCofactor.Lists (1.4s)\n✔ [7854/7964] Built ShiftedCofactor.Balanced (1.6s)\n✔ [7856/7964] Built ShiftedCofactor.Volume (2.4s)\n✔ [7858/7964] Built ShiftedCofactor.Multiplicity (1.3s)\n✔ [7860/7964] Built ShiftedCofactor.Profiles (1.9s)\n✔ [7862/7964] Built ShiftedCofactor.Gram (1.6s)\n✔ [7864/7964] Built ShiftedCofactor.Pool (1.4s)\n✔ [7866/7964] Built ShiftedCofactor.Allocation (1.4s)\n✔ [7868/7964] Built ShiftedCofactor.Shells (1.0s)\n✔ [7870/7964] Built ShiftedCofactor.Critical (2.1s)\n✔ [7872/7964] Built ShiftedCofactor.Collision (1.5s)\n✔ [7874/7964] Built ShiftedCofactor.PrimeSums (1.7s)\n✔ [7876/7964] Built ShiftedCofactor.Counting (1.5s)\n✔ [7878/7964] Built ShiftedCofactor.Mertens (2.8s)\n✔ [7880/7964] Built ShiftedCofactor.Periodic (3.5s)\n✔ [7882/7964] Built ShiftedCofactor.GcdTail (2.0s)\n✔ [7884/7964] Built ShiftedCofactor.Packets (1.7s)\n✔ [7886/7964] Built ShiftedCofactor.Tail (1.5s)\n✔ [7888/7964] Built ShiftedCofactor.Erasures (1.7s)\n✔ [7890/7964] Built ShiftedCofactor.Supply (2.2s)\n✔ [7892/7964] Built ShiftedCofactor.LayerLower (1.8s)\n✔ [7894/7964] Built ShiftedCofactor.Coefficients (1.7s)\n✔ [7896/7964] Built ShiftedCofactor.Dyad (1.3s)\n✔ [7898/7964] Built ShiftedCofactor.Powers (1.6s)\n✔ [7900/7964] Built ShiftedCofactor.Transfer (1.4s)\n✔ [7902/7964] Built ShiftedCofactor.Tilt (1.5s)\n✔ [7904/7964] Built ShiftedCofactor.Rough (1.9s)\n✔ [7906/7964] Built ShiftedCofactor.LargeDeviation (2.4s)\n✔ [7908/7964] Built ShiftedCofactor.LocalSquare (1.7s)\n✔ [7910/7964] Built ShiftedCofactor.FiniteSieve (1.9s)\n✔ [7912/7964] Built ShiftedCofactor.SquareDensity (1.4s)\n✔ [7914/7964] Built ShiftedCofactor.ProfileSieve (1.7s)\n✔ [7916/7964] Built ShiftedCofactor.Abel (2.2s)\n✔ [7918/7964] Built ShiftedCofactor.Cofactor (1.8s)\n✔ [7920/7964] Built ShiftedCofactor.Windows (1.6s)\n✔ [7922/7964] Built ShiftedCofactor.Exceptions (1.4s)\n✔ [7924/7964] Built ShiftedCofactor.Normalization (1.7s)\n✔ [7926/7964] Built ShiftedCofactor.DyadicCollision (1.4s)\n✔ [7928/7964] Built ShiftedCofactor.Uniform (1.4s)\n✔ [7930/7964] Built ShiftedCofactor.Eligible (1.6s)\n✔ [7932/7964] Built ShiftedCofactor.Recovery (1.9s)\n✔ [7934/7964] Built ShiftedCofactor.Weighted (1.7s)\n✔ [7936/7964] Built ShiftedCofactor.Divisibility (1.5s)\n✔ [7938/7964] Built ShiftedCofactor.OneSided (1.8s)\n✔ [7940/7964] Built ShiftedCofactor.SparseTail (1.5s)\n✔ [7942/7964] Built ShiftedCofactor.SmallPrime (2.0s)\n✔ [7944/7964] Built ShiftedCofactor.Sparse (1.3s)\n✔ [7946/7964] Built ShiftedCofactor.Sequences (1.5s)\n✔ [7948/7964] Built ShiftedCofactor.Basel (1.4s)\n✔ [7950/7964] Built ShiftedCofactor.Decoder (1.3s)\n✔ [7952/7964] Built ShiftedCofactor.Signs (1.3s)\n✔ [7954/7964] Built ShiftedCofactor.Threshold (1.6s)\n✔ [7956/7964] Built ShiftedCofactor.ProfileTile (1.7s)\n✔ [7958/7964] Built ShiftedCofactor.ProfileLimits (1.7s)\n✔ [7960/7964] Built ShiftedCofactor (1.0s)\n✔ [7962/7964] Built Solution (1.8s)\nBuild completed successfully (7964 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"},
+  "build_challenge":
+  {"output":
+   {"proc":
+    {"stdout":
+     "⚠ [7811/7813] Built Challenge (2.4s)\nwarning: Challenge.lean:459:8: declaration uses `sorry`\nwarning: Challenge.lean:462:8: declaration uses `sorry`\nwarning: Challenge.lean:466:8: declaration uses `sorry`\nwarning: Challenge.lean:470:8: declaration uses `sorry`\nwarning: Challenge.lean:473:8: declaration uses `sorry`\nwarning: Challenge.lean:477:8: declaration uses `sorry`\nwarning: Challenge.lean:481:8: declaration uses `sorry`\nwarning: Challenge.lean:486:8: declaration uses `sorry`\nwarning: Challenge.lean:494:8: declaration uses `sorry`\nwarning: Challenge.lean:502:8: declaration uses `sorry`\nwarning: Challenge.lean:512:8: declaration uses `sorry`\nwarning: Challenge.lean:518:8: declaration uses `sorry`\nwarning: Challenge.lean:522:8: declaration uses `sorry`\nwarning: Challenge.lean:526:8: declaration uses `sorry`\nwarning: Challenge.lean:532:8: declaration uses `sorry`\nwarning: Challenge.lean:538:8: declaration uses `sorry`\nwarning: Challenge.lean:544:8: declaration uses `sorry`\nwarning: Challenge.lean:550:8: declaration uses `sorry`\nwarning: Challenge.lean:556:8: declaration uses `sorry`\nwarning: Challenge.lean:563:8: declaration uses `sorry`\nwarning: Challenge.lean:570:8: declaration uses `sorry`\nwarning: Challenge.lean:578:8: declaration uses `sorry`\nwarning: Challenge.lean:582:8: declaration uses `sorry`\nwarning: Challenge.lean:585:8: declaration uses `sorry`\nwarning: Challenge.lean:589:8: declaration uses `sorry`\nwarning: Challenge.lean:595:8: declaration uses `sorry`\nwarning: Challenge.lean:601:8: declaration uses `sorry`\nwarning: Challenge.lean:606:8: declaration uses `sorry`\nwarning: Challenge.lean:616:8: declaration uses `sorry`\nwarning: Challenge.lean:623:8: declaration uses `sorry`\nwarning: Challenge.lean:630:8: declaration uses `sorry`\nwarning: Challenge.lean:643:8: declaration uses `sorry`\nwarning: Challenge.lean:652:8: declaration uses `sorry`\nwarning: Challenge.lean:661:8: declaration uses `sorry`\nwarning: Challenge.lean:665:8: declaration uses `sorry`\nwarning: Challenge.lean:669:8: declaration uses `sorry`\nwarning: Challenge.lean:673:8: declaration uses `sorry`\nwarning: Challenge.lean:677:8: declaration uses `sorry`\nwarning: Challenge.lean:682:8: declaration uses `sorry`\nwarning: Challenge.lean:689:8: declaration uses `sorry`\nwarning: Challenge.lean:699:8: declaration uses `sorry`\nwarning: Challenge.lean:709:8: declaration uses `sorry`\nwarning: Challenge.lean:715:8: declaration uses `sorry`\nwarning: Challenge.lean:721:8: declaration uses `sorry`\nwarning: Challenge.lean:726:8: declaration uses `sorry`\nwarning: Challenge.lean:733:8: declaration uses `sorry`\nwarning: Challenge.lean:741:8: declaration uses `sorry`\nwarning: Challenge.lean:747:8: declaration uses `sorry`\nwarning: Challenge.lean:756:8: declaration uses `sorry`\nwarning: Challenge.lean:764:8: declaration uses `sorry`\nwarning: Challenge.lean:767:8: declaration uses `sorry`\nwarning: Challenge.lean:771:8: declaration uses `sorry`\nwarning: Challenge.lean:775:8: declaration uses `sorry`\nwarning: Challenge.lean:779:8: declaration uses `sorry`\nwarning: Challenge.lean:784:8: declaration uses `sorry`\nwarning: Challenge.lean:792:8: declaration uses `sorry`\nwarning: Challenge.lean:797:8: declaration uses `sorry`\nwarning: Challenge.lean:803:8: declaration uses `sorry`\nwarning: Challenge.lean:807:8: declaration uses `sorry`\nwarning: Challenge.lean:812:8: declaration uses `sorry`\nwarning: Challenge.lean:818:8: declaration uses `sorry`\nwarning: Challenge.lean:823:8: declaration uses `sorry`\nwarning: Challenge.lean:828:8: declaration uses `sorry`\nwarning: Challenge.lean:835:8: declaration uses `sorry`\nwarning: Challenge.lean:843:8: declaration uses `sorry`\nwarning: Challenge.lean:849:8: declaration uses `sorry`\nwarning: Challenge.lean:856:8: declaration uses `sorry`\nwarning: Challenge.lean:862:8: declaration uses `sorry`\nwarning: Challenge.lean:868:8: declaration uses `sorry`\nwarning: Challenge.lean:876:8: declaration uses `sorry`\nwarning: Challenge.lean:885:8: declaration uses `sorry`\nwarning: Challenge.lean:894:8: declaration uses `sorry`\nwarning: Challenge.lean:900:8: declaration uses `sorry`\nwarning: Challenge.lean:906:8: declaration uses `sorry`\nwarning: Challenge.lean:914:8: declaration uses `sorry`\nBuild completed successfully (7813 jobs).\n",
+     "stderr": ""}},
+   "judgement": "success"}},
+ "judgement": "accepted"}

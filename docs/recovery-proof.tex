@@ -1,0 +1,418 @@
+\documentclass[12pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{18365A}
+\definecolor{link}{HTML}{144C66}
+\usepackage[colorlinks=true,linkcolor=link,urlcolor=link,bookmarksnumbered=true]{hyperref}
+\usepackage{bookmark,fancyhdr}
+\hypersetup{pdftitle={Recovery below the threshold on every widening window},
+ pdfauthor={OpenAI Codex (GPT-6), research note for Brice Pouly}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Recovery from an exact product}
+\fancyhead[R]{\small\color{ink}Proof note for Theorem 1.2}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{1em}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 2pt}
+\newtheorem*{main}{Theorem}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\dd}{\mathcal D}
+\newcommand{\ii}{\mathbf 1}
+\newcommand{\Om}{\Omega}
+\newcommand{\ep}{\varepsilon}
+\newcommand{\source}{\href{https://doi.org/10.5281/zenodo.24578832}{Zenodo 24578832}}
+\newcommand{\gitbase}{https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/blob/313fec2dec1d49c636187b6e8ac2271d6eeb2bcc}
+\newcommand{\file}[1]{\href{\gitbase/ShiftedCofactor/#1.lean}{\texttt{#1}}}
+\newcommand{\files}[1]{\par\vfill\noindent{\small\color{ink}\textbf{Lean modules}\quad #1}\par}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\large\bfseries\color{ink}Recovery below the threshold on every widening window}\par
+\smallskip
+{\small Research note for Brice Pouly's \emph{Shifted-cofactor cancellation and a
+multiplicity threshold for product representations} (\source)}\par
+{\small Prepared by OpenAI Codex (GPT-6) for author review}
+\end{center}
+
+Write $\Om(n)$ for the total number of prime factors, counted with multiplicity.
+Let $\dd_k(D)=\{D<d\le 2D:\Om(d)=k\}$, $H_k(D)=\sum_{d\in\dd_k(D)}1/d$ and
+$A_k(n)=\#\{d\in\dd_k(D):d\mid n\}$. Choose $d$ in this layer and $m$ in $(U,V]$
+independently, each with mass proportional to the reciprocal. A certificate
+$A_k(dm)=1$ identifies $d$ even if the observer does not know $U,V$.
+
+\begin{main}
+Fix an integer $b\ge 1$ and a real $0<r<1$ with
+\[
+ J(r)=(1+r)\log(1+r)-r\log r<1.
+\]
+There are $\ep,\delta>0$ and $R>1$ such that, whenever $D\ge R$ and
+$1\le k\le(r+\ep)\log\log D$, the layer is nonempty and
+\begin{equation}\label{goal}
+ \PP\big(A_k(dm)=1,\ m+b\text{ squarefree}\big)\ge\delta
+\end{equation}
+in both of the following cases.
+\begin{enumerate}
+\item $U=A$, $V=2A$ for any $A\ge R$.
+\item $1\le U<V$ and $\log(V/U)\ge R$.
+\end{enumerate}
+\end{main}
+In particular, the two scales in the first case can grow independently.
+This answers the question at the end of \S7 of the source paper. At
+$r=1/2$ one has $J(r)<1$, whereas
+$\frac12\log(1+t)+1/t\ge51/50$ for every $t>1$. Even the example $U=D$,
+$\log(V/U)=\log\log D$ admits the certificate with positive probability.
+The proof does not cover $J(r)=1$.
+
+The key is to keep both unexchanged factors. Removing three primes uses
+the two dyadic constraints and the comparison of the exchanged divisors.
+When the residual factors are small, their difference in prime counts
+pays for the apparent loss in the range of their logarithms.
+
+\smallskip\noindent{\small Each page links to the corresponding files in the Lean 4.37.0-rc2 proof at commit\par\noindent
+\href{\gitbase/Challenge.lean}{\texttt{313fec2dec1d49c636187b6e8ac2271d6eeb2bcc}}.
+\par\noindent The cancellation theorem remains separate. The source paper and this explanatory note are available under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\files{\file{Threshold}, \file{Recovery}, \file{Sequences}, \file{Signs}.}
+\newpage
+\section{What a rival divisor forces}\label{exchange}
+Set $X=\log D$, $Y=\log A$. We first work on $(A,2A]$.
+For a large integer $h$ let $R_h$ be the event that $m$ has no prime
+factor at most $2\exp(e^h)$ and put
+\[
+ \rho_h=\prod_{p\le 2\exp(e^h)}(1-1/p),\qquad Z_j=2\exp(e^{j+1}).
+\]
+Fix a sufficiently small $\eta>0$ depending on $r$. Write
+$\Om_z(n)=\sum_{p\le z}v_p(n)$. On $R_h$ we keep only pairs with all
+exponents at most $h$, and with
+\begin{align}
+ \Om_{Z_j}(d)&\le(r+\eta)j,\qquad
+ \Om_{Z_j}(m)\le(1+\eta)j\qquad(j\ge h),\label{prof}\\
+ k&\le(r+\eta)\log X,\qquad \Om(m)\ge(1-\eta)\log Y.\label{order}
+\end{align}
+Here and below the scales $j$ are integers. By \S\ref{tails} the total
+discarded mass with weights $1/(dm)$ is $o(\rho_h H_k(D))$ as $h$ tends
+to infinity through even integers, after the upper limit in $D,A$.
+All estimates are uniform for $1\le k\le(r+\eta/4)\log X$.
+
+If $d'\ne d$ is another divisor counted by $A_k(dm)$, put $u=(d,d')$,
+$x=d/u$, $y=d'/u$. Then
+\[
+ d=xu,\qquad m=yv,\qquad x/2<y<2x,\qquad \Om(x)=\Om(y)>0.
+\]
+Indeed, $(x,y)=1$ implies $y\mid m$. We may drop coprimality when
+bounding the total mass from above. Define
+\[
+ j=\lfloor\log\log x\rfloor,\qquad
+ s=\min\{j,\lfloor\log\log\max(u,v)\rfloor\},
+\]
+taking the second floor as zero if $u=v=1$. Since $y\mid m$ and $y>1$,
+we have $j\ge h$.
+
+If $s<j$, both $\log u$ and $\log v$ are below $e^j$. Hence
+$\log X\le j+2$ and $\log Y\ge j-2$ for large $h$. With
+$\gamma=1-r-3\eta>0$, equation \eqref{order} gives
+\begin{equation}\label{gap}
+ \Om(v)-\Om(u)=\Om(m)-k\ge \gamma j
+\end{equation}
+as soon as $\eta h\ge4$. In particular $v>1$. Its roughness implies
+$s\ge h$. This rules out the doubly small residual at a bounded scale.
+\files{\file{BasisData}, \file{Collision}, \file{Volume}, \file{Profiles}.}
+
+\newpage
+\section{Paying for three logarithms}
+Let $E=e^j$. Mark three of the four positions, keeping one unchanged
+as the root. In each marked integer $w$, choose a prime divisor $p$,
+give it weight $\log p$, and divide by $p$ once. Choices in different
+positions may use the same prime. Since all exponents are at most $h$,
+\[
+ \sum_{p\mid w}\log p\ge (\log w)/h.
+\]
+The following choice makes the product of the three marked logarithms
+at least $XYe^s/20$.
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Range & Root & Marked positions\\
+\midrule
+$\log u,\log v\ge E$ & $y$ & $x,u,v$\\
+$\log u\ge E>\log v$ & $v$ & $u,x,y$\\
+$\log v\ge E>\log u$ & $u$ & $x,y,v$\\
+$\max(\log u,\log v)<E$ & $\min(u,v)$ & $x,y,\max(u,v)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the numerical bound use $E\le\log x\le3E$,
+$E/2\le\log y\le4E$, $X\le\log u+\log x$ and
+$Y\le\log v+\log y$. In the last row $X\le 2\log x$,
+$Y\le3\log y$ and the larger residual has logarithm at least $e^s$.
+Use $u$ as the root in a tie in that row.
+
+Write bars for the reduced positions, including the unchanged root.
+Fix these four values. We reconstruct the marked integers by moving
+outwards from the root on the path
+\[
+ u\ \xleftrightarrow{\ D<ux\le2D\ }\ x\
+ \xleftrightarrow{\ x/2<y<2x\ }\ y\
+ \xleftrightarrow{\ A<yv\le2A\ }\ v .
+\]
+Once its parent is known, each prime lies in some $(B,4B]$ with $B>0$.
+Chebyshev's bound gives
+$\sum_{B<p\le4B}(\log p)/p\le C=4\log4$. Summing from the leaves
+inwards bounds the weighted sum over triples by $C^3$.
+
+Let $d_0=\bar u\bar x$, $m_0=\bar y\bar v$. Restoring the primes
+multiplies the denominator by exactly their product. For fixed reduced
+positions the original harmonic mass is thus at most
+\begin{equation}\label{three}
+ \frac{20 C^3 h^3 e^{-s}}{XY}\frac1{d_0m_0}.
+\end{equation}
+The argument sums all choices. There is no need to identify a distinguished
+large prime, or to enlarge either original dyad.
+\files{\file{Pivots}, \file{Triple}, \file{Path}, \file{Peel}, \file{Volume}.}
+\newpage
+\section{Two counts with the same exponent}\label{two}
+Fix $d_0,m_0,j,s$ and the root position. A reduced quadruple is uniquely
+determined by either $(\bar x,\bar y)$ or $(\bar u,\bar v)$. For $z,t>0$
+we have
+\[
+ \sum_{\substack{a\mid n\\p\mid a\,\Rightarrow\,p\le z}}t^{\Om(a)}
+ \le (1+t)^{\Om_z(n)} .
+\]
+Indeed, send the exponent of each prime to the initial segment of the
+corresponding labelled occurrences. This gives an injection even for
+prime powers. We use $t=1/r>1$.
+
+\paragraph{When $s=j$.}
+Both $\bar x,\bar y$ have all prime factors at most $Z_j$ and
+$\Om(\bar x)-\Om(\bar y)\ge-1$. Weight them by $t$ and $1/t$
+respectively. By \eqref{prof} the number of splits is at most
+\[
+ t (1+t)^{(r+\eta)j}(1+1/t)^{(1+\eta)j}.
+\]
+
+\paragraph{When $s<j$.}
+Now $\bar u,\bar v$ have all prime factors at most $Z_s$. Equation
+\eqref{gap} gives $\Om(\bar v)-\Om(\bar u)\ge\gamma j-1$. Weight
+them by $1/t$ and $t$, respectively. The new upper bound is
+\[
+ t^{1-\gamma j}(1+1/t)^{(r+\eta)s}(1+t)^{(1+\eta)s}.
+\]
+At $\eta=0$ the two rates per unit of $s$, after taking out the factor
+$t^{1-\gamma(j-s)}$ in the second count, agree. In fact
+\begin{align*}
+ r\log(1+t)+\log(1+1/t)&=J(r),\\
+ r\log(1+1/t)+\log(1+t)-(1-r)\log t&=J(r).
+\end{align*}
+Choose $\eta>0$ small enough for both rates to be below $1-c$, with
+$0<c\le\gamma\log t$. Each count is at most $t\exp(s-cj)$.
+
+Multiplying by \eqref{three} cancels the factor $\exp(s)$. Sum over
+the four roots, $h\le s\le j$ and $j\ge h$. The retained collision mass
+is bounded by
+\begin{equation}\label{banks}
+ \frac{80 C^3 t}{XY}\,h^3
+ \left(\sum_{j\ge h}(j+1)e^{-cj}\right)
+ \left(\sum_{d_0}\frac1{d_0}\right)
+ \left(\sum_{m_0}\frac1{m_0}\right).
+\end{equation}
+Here $d_0\le2D$ has order $k-1$ or $k-2$, omitting negative orders, and
+$m_0\le2A$ satisfies $R_h$. We next bound both sums uniformly.
+\files{\file{Labels}, \file{Rates}, \file{Splits}, \file{Shells}, \file{Collision}.}
+
+\newpage
+\section{The mass of a layer}\label{layer}
+Let $P(T)=\sum_{p\le T}1/p$. For $\log T\ge1$ we use
+\[
+ \log\log T-9\le P(T)\le\log\log T+11,\qquad
+ \sum_{p\le T}\frac{\log p}p\le2\log T .
+\]
+The last inequality follows by taking logarithms of $\lfloor T\rfloor!$
+and counting multiples of each prime. The harmonic sum up to $T$ is at
+most $\prod_{p\le T}(1-1/p)^{-1}\le\exp(P(T)+9)$.
+For the upper estimate, the squarefree product $\prod_{p\le T}(1+1/p)$
+is at least $\exp(P(T)-1)$. Its terms have mean log size at most $2\log T$.
+At least half their mass lies below $T^4$, where the harmonic sum is at
+most $1+4\log T$. These arguments give the stated bounds.
+
+Put $L=P(D^{1/16})$, $a=k-1$, $C_i(L)=L^i/i!$. For all sufficiently
+large $D$ we have $a\le(r+\eta/2)L\le L$ and
+\begin{equation}\label{low}
+ C_a(L)\le16 X H_k(D).
+\end{equation}
+For a proof, take $B=X/4$ and $S=\sum_{p\le D^{1/16}}(\log p)/p$.
+Expanding $a$ ordered prime choices and using at most $a!$ orderings
+of any product gives
+\[
+ \sum_{\substack{n\le\sqrt D\\\Om(n)=a}}\frac{(B-\log n)_+}{n}
+ \ge C_a(L)(B-aS/L)\ge \tfrac12 B C_a(L).
+\]
+Indeed the positive part vanishes beyond $\exp B$, and we may drop
+it on the lower-bound side. The proof in Lean makes the same count
+inductively. Append to $n$ a prime in $(D/n,2D/n]$. The prime number
+theorem in the form $\vartheta(T)/T\to1$ gives
+$\sum_{T<p\le2T}(\log p)/p\ge1/4$ uniformly for $T\ge\sqrt D$ once
+$D$ is large. Each appended prime exceeds $\sqrt D$ and hence exceeds
+$n$. The construction is injective. Since $\log p\le2X$, this proves
+\eqref{low} and nonemptiness.
+
+For a nonnegative completely multiplicative $f$ with $f(p)\le3/(2p)$,
+write $F_i=\sum_{n\le N,\ \Om(n)=i}f(n)$ over positive integers. Then
+\begin{equation}\label{up}
+ F_i\le C_i(B')\quad\text{if}\quad
+ B'\ge\max\{i,\ 9+\textstyle\sum_{p\le N}f(p)\}.
+\end{equation}
+Marking the $l$th occurrence of a prime, $1\le l\le v_p(n)$, gives
+$iF_i\le\sum_{p\le N}\sum_{l=1}^i f(p)^l F_{i-l}$.
+Use induction, $C_{i-l}(B')\le C_{i-1}(B')$ and
+$\sum_{l\ge1}f(p)^l\le f(p)+9/p^2$.
+\files{\file{PrimeSums}, \file{Mertens}, \file{Supply}, \file{LayerLower}, \file{Coefficients}.}
+\newpage
+\section{A bound on one dyad}\label{dyad}
+For $N=\lfloor2D\rfloor$ we have $P(2D)+9\le L+46$. If
+$9+\sum_{p\le2D} f(p)\le L+Z$ with $Z\ge0$, then for $i\le a\le t_0 L$
+and $a\le L$, \eqref{up} gives
+\begin{equation}\label{rat}
+ F_i\le C_a(L+Z)\le e^{t_0 Z}C_a(L).
+\end{equation}
+Use $f(n)=1/n$, $t_0=1$ and \eqref{low} to obtain the first of
+\[
+ \sum_{d_0}\frac1{d_0}\le32 e^{46} XH_k(D),\qquad
+ \sum_{m_0}\frac1{m_0}\le e^{30}Y\rho_h.
+\]
+For the second use the Euler product over allowed primes up to $2A$,
+assuming $A\ge\exp(e^h)$. Removing the forbidden primes contributes
+exactly $\rho_h$. Equation \eqref{banks} is now
+$o(\rho_h H_k(D))$ in the stated order of limits.
+
+We also need upper bounds on individual dyads. For $F\subset(T,2T]$ put
+\[
+ E_l(F)=\{n/p^l:n\in F,\ p\ \text{prime},\ p^l\mid n\},\qquad l\ge1.
+\]
+Expanding $\log n$ over prime occurrences and using the weight in
+\S2 for each fixed remaining factor gives
+\begin{align*}
+ \log T\sum_{n\in F}f(n)
+ &\le \frac{3C}2\sum_{l\ge1}(3/4)^{l-1}\sum_{m\in E_l(F)}f(m)\\
+ &\le 12C\sup_{l\ge1}\left\{(6/7)^{l-1}\sum_{m\in E_l(F)}f(m)\right\}.
+\end{align*}
+Indeed $T<p^lm\le2T$ restricts $p$ to an interval of endpoint
+ratio at most two, and $(3/4)/(6/7)=7/8$.
+
+Apply this to $f(n)=1/n$ on the layer or on the rough cofactor dyad.
+The inner sums are bounded respectively by $e^{46} C_a(L)$ and
+$e^{30}Y\rho_h$. If $F$ contains only integers with some exponent above
+$h=2w+4$, we gain a factor $3(6/7)^w$ in either bound on the supremum.
+For $l>w$ the discount suffices. Otherwise a prime power $p^{w+2}$
+still divides each remaining factor. Remove this power, use the same
+bound for the new residual set, then sum
+$\sum_p(3/(2p))^{w+2}\le(9/4)(3/4)^w$.
+\files{\file{Normalization}, \file{Rough}, \file{Erasures}, \file{Dyad}, \file{Powers}.}
+
+\newpage
+\section{Uniform control of the discarded pairs}\label{tails}
+Take $\alpha=\eta/8$, with $0<\eta<1$. To bound the upper tail in
+\eqref{prof}, use
+\[
+ f(n)=(1+\alpha)^{\Om_{Z_j}(n)}/n .
+\]
+Its prime sum exceeds the untilted sum by at most
+$\alpha P(Z_j)\le\alpha(j+13)$. For the first marginal take
+$t_0=r+\eta/2$ and $Z=46+\alpha(j+13)$ in \eqref{rat}. Every remaining
+layer after removal of $p^l$ has order at most $a$. Use the dyadic bound
+in \S\ref{dyad}, divide by $(1+\alpha)^{(r+\eta)j}$, and apply
+\eqref{low}. Since
+\[
+ (r+\eta/2)\alpha-(r+\eta)\log(1+\alpha)\le-\alpha^2,
+\]
+the exceptional mass on this marginal is $O(e^{-\alpha^2j}H_k(D))$.
+
+For the second marginal restrict all primes in the product to those
+outside the forbidden set. As $f(p)\le3/(2p)$, the logarithm of its
+Euler product is at most the sum of its prime values plus nine.
+For the reciprocal weight the allowed prime sum is at most
+\[
+ P(2A)-\sum_{p\le2\exp(e^h)}1/p
+ \le \log Y+\log\rho_h+O(1).
+\]
+The last estimate follows by expanding $\log(1-1/p)$ with a summable
+quadratic error. The additional term is at most $\alpha(j+13)$.
+Thus the dyadic estimate, divided by $(1+\alpha)^{(1+\eta)j}$,
+gives $O(e^{-\alpha^2j}\rho_h)$.
+In both upper tails the constants are absolute. Summing over all
+$j\ge h$ preserves the required decay.
+
+Finally take $f(n)=(1-\alpha)^{\Om(n)}/n$. The full Euler product up to
+$2A$ is $O(Y^{1-\alpha})$. The dyadic estimate bounds the mass with
+$\Om(m)\le(1-\eta)\log Y$ by
+\[
+ O\big(Y^{-\alpha-(1-\eta)\log(1-\alpha)}\big)
+ =O\big(Y^{-\alpha^2}\big).
+\]
+The last estimate suffices because $h$ remains fixed as $A$ tends to
+infinity. Only then do we increase $h$.
+
+The total rough mass of the second marginal is $O(\rho_h)$ by the same
+dyadic argument. Combining both marginal estimates, the exponent bound
+of \S\ref{dyad} and \eqref{banks}, we can fix one $h$ for which the mass
+on $R_h$ with a rival is at most $\rho_h H_k(D)/24$ for all sufficiently
+large $D,A$ simultaneously.
+\files{\file{Tilt}, \file{LargeDeviation}, \file{Cofactor}, \file{Exceptions}, \file{Uniform}.}
+\newpage
+\section{A certificate and the shifted sign}
+For a finite set of excluded primes $P$, require $p\nmid m$ for each
+$p\in P$. Given this restriction, the local survival probability for
+the condition $p^2\nmid m+b$ is
+\[
+ s_p=
+ \begin{cases}
+ 1 & p\in P,\ p\mid b,\\
+ 1-1/(p(p-1)) & p\in P,\ p\nmid b,\\
+ 1-1/p^2 & p\notin P .
+ \end{cases}
+\]
+The Chinese remainder theorem gives the product over any finite set of
+square tests. For $m\le N$ the number lost at larger primes $p>z$ is at
+most $(N+b)\sum_{n>z}1/n^2\le(N+b)/z$ by counting the multiples among
+$1,\ldots,N+b$. Thus the conditional natural density is $\prod_p s_p$.
+It is at least $1/3$. Indeed through $z=8$ the product of the least
+possible factors is at least $z/(3(z-1))$. For larger integral $z$ the
+same bound follows by induction using the factor $1-1/(z(z-1))$ even at
+composite steps.
+
+For the primes defining $R_h$ this gives, eventually on $(A,2A]$,
+at least $\rho_h A/6$ eligible integers, of harmonic mass at least
+$\rho_h/12$. Subtract the rival mass in \S\ref{tails}. Since the harmonic
+mass of the dyad is at most two, the probability in \eqref{goal} is
+at least $\rho_h/48$. This subtraction addresses the two requirements
+jointly.
+
+Let $R_1>1$ be a common lower threshold for the dyads. Peel off intervals
+$(V/2,V]$ successively, halving $V$ while $V>2R_1U$. The remainder has
+harmonic mass at most $1+\log(2R_1)$. As
+$\big|\sum_{U<m\le V}1/m-\log(V/U)\big|\le1$, at least half the mass
+lies in the retained dyads for sufficiently large width. We may take
+$\delta=\rho_h/96$, completing the proof.
+
+For $f=\lambda$ or $\mu$, define $T(n)=f(n/d+b)$ when $A_k(n)=1$,
+where $d$ is the unique eligible divisor, and zero otherwise. The
+correlation $\EE[f(m+b)T(dm)]$ equals the mass of uniqueness for
+$\lambda$ and the mass in \eqref{goal} for $\mu$. At layer ratio zero
+a separate one-sided bound makes the collision probability tend to zero.
+The optimal correlations then tend to $1$ and $6/\pi^2$, respectively,
+as in the source paper.
+\files{\file{LocalSquare}, \file{SquareDensity}, \file{Eligible}, \file{Recovery}, \file{Sparse}, \file{Signs}.}
+\end{document}
